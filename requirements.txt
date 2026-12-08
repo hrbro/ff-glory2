@@ -1,0 +1,8 @@
+aiohttp>=3.9,<4
+requests>=2.31,<3
+httpx>=0.27,<1
+pycryptodome>=3.20,<4
+google-play-scraper>=1.2.7,<2
+protobuf>=5.27
+protobuf-decoder
+urllib3>=2,<3
